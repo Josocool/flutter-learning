@@ -16,7 +16,7 @@ double calculateOrderTotal({
 void main() {
   final priceOrder = calculateOrderTotal(
     price: 100000,
-    quantity: 2,
+    quantity: 0,
     discount: 10,
     shippingFee: 15000,
   );
